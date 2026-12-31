@@ -1,0 +1,21 @@
+AURORA IPTV — PWA para iPhone
+
+O QUE É
+Aplicativo web instalável (PWA). Não precisa de Mac nem App Store. O ZIP contém o site; para instalar como ícone no iPhone, primeiro publique os arquivos em uma hospedagem HTTPS (por exemplo, GitHub Pages, Cloudflare Pages ou Netlify).
+
+COMO INSTALAR NO IPHONE
+1. Publique o conteúdo desta pasta em um endereço HTTPS.
+2. Abra esse endereço no Safari do iPhone (não dentro do navegador do WhatsApp/Instagram).
+3. Toque em Compartilhar → Adicionar à Tela de Início → Adicionar.
+4. Abra o ícone Aurora.
+
+COMO USAR
+- Toque em Importar lista e escolha um arquivo .m3u ou .m3u8 no app Arquivos.
+- Ou use Adicionar por URL. Alguns servidores bloqueiam downloads por navegador (CORS); nesse caso, baixe a lista e importe o arquivo.
+- Busque canais, filtre categorias e marque favoritos.
+
+LIMITAÇÕES
+- O player usa os recursos nativos do navegador. HLS costuma funcionar no Safari; outros formatos/servidores podem não funcionar.
+- O EPG e o login Xtream ainda não estão implementados nesta versão.
+- Favoritos e lista importada não são sincronizados entre aparelhos; a lista deve ser importada novamente após limpar os dados do site.
+- Use apenas listas e transmissões que você tenha autorização para acessar.
